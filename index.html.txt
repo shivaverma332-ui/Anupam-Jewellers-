@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anupam Jewellers | Purity, Trust & Heritage Craftsmanship - Phaphund, Auraiya</title>
+    <meta name="description" content="Anupam Jewellers in Phaphund, Auraiya, Uttar Pradesh. 100% BIS Hallmarked 916 Gold, Bridal Jewellery, Diamond Rings, and Silver Articles.">
+    
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#FBF8F1',
+                            100: '#F5EEDB',
+                            200: '#EAD8B1',
+                            300: '#DEC083',
+                            400: '#D4AF37',
+                            500: '#B8860B',
+                            600: '#9A6E08',
+                            700: '#7A5506',
+                        },
+                        burgundy: {
+                            800: '#4A0E17',
+                            900: '#36080F',
+                            950: '#240409',
+                        },
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#F7F2E9',
+                            200: '#EFE6D5',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle scrollbar and smooth transitions */
+        body {
+            background-color: #FDFBF7;
+            color: #2A2421;
+            font-family: 'Poppins', sans-serif;
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-btn {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+            transition: all 0.3s ease;
+        }
+        .gold-btn:hover {
+            background: linear-gradient(135deg, #E2BE46 0%, #9E7207 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 10px 20px -5px rgba(184, 134, 11, 0.35);
+        }
+        .card-hover {
+            transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 30px -10px rgba(54, 8, 15, 0.12);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-burgundy-950">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-burgundy-950 text-gold-200 text-xs py-2 px-4 text-center tracking-wide border-b border-gold-500/20">
+        <span class="inline-flex items-center gap-2">
+            <i class="fa-solid fa-certificate text-gold-400"></i>
+            100% BIS Hallmarked 916 Gold & Certified Purity | Phaphund, Auraiya's Trusted Showroom
+        </span>
+    </div>
+
+    <!-- 1. Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-gold-200/70 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full bg-burgundy-900 border-2 border-gold-400 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                        <span class="font-serif text-gold-400 text-xl font-bold">AJ</span>
+                    </div>
+                    <div>
+                        <span class="block font-serif text-xl sm:text-2xl font-bold text-burgundy-900 tracking-tight leading-none">
+                            Anupam Jewellers
+                        </span>
+                        <span class="block text-[11px] uppercase tracking-[0.2em] text-gold-600 font-medium mt-1">
+                            Phaphund • Auraiya
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-stone-700">
+                    <a href="#home" class="hover:text-gold-600 transition-colors">Home</a>
+                    <a href="#rates" class="hover:text-gold-600 transition-colors">Today's Rates</a>
+                    <a href="#collections" class="hover:text-gold-600 transition-colors">Collections</a>
+                    <a href="#trust" class="hover:text-gold-600 transition-colors">About Us</a>
+                    <a href="#contact" class="hover:text-gold-600 transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openWhatsApp('Namaste Anupam Jewellers! Mujhe aapke jewellery collection ke baare mein jaankari chahiye.')" 
+                        class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full inline-flex items-center gap-2 shadow-sm transition-all">
+                        <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                        <span class="hidden sm:inline">WhatsApp Us</span>
+                        <span class="sm:hidden">Chat</span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-burgundy-900 hover:bg-cream-200 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream-50 border-t border-gold-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-800 hover:bg-cream-200 font-medium">Home</a>
+            <a href="#rates" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-800 hover:bg-cream-200 font-medium">Today's Gold & Silver Rates</a>
+            <a href="#collections" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-800 hover:bg-cream-200 font-medium">Featured Collections</a>
+            <a href="#trust" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-800 hover:bg-cream-200 font-medium">Why Choose Us</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-stone-800 hover:bg-cream-200 font-medium">Visit Showroom & Contact</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="relative bg-burgundy-950 text-cream-50 overflow-hidden">
+        <!-- Decorative Ambient Glow -->
+        <div class="absolute inset-0 opacity-20 pointer-events-none" 
+             style="background-image: radial-gradient(circle at 75% 30%, #D4AF37 0%, transparent 55%), radial-gradient(circle at 15% 80%, #7A5506 0%, transparent 45%);">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-burgundy-900/90 border border-gold-400/40 text-gold-300 text-xs font-medium tracking-wider uppercase mb-6">
+                        <i class="fa-solid fa-crown text-gold-400"></i>
+                        Trusted Legacy in Phaphund, Auraiya
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+                        Shuddhata Aur Vishwas Ki <span class="gold-gradient-text italic">Parampara</span>
+                    </h1>
+                    <p class="mt-6 text-cream-200/90 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Discover exquisite 100% BIS Hallmarked 916 Gold, Bridal Masterpieces, and Pure Silver ornaments crafted with generations of trust for your family's most auspicious moments.
+                    </p>
+                    
+                    <div class="mt-9 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#collections" class="w-full sm:w-auto gold-btn text-burgundy-950 font-semibold px-8 py-4 rounded-full text-center shadow-lg">
+                            Explore Collections
+                        </a>
+                        <button onclick="openWhatsApp('Namaste Anupam Jewellers! Main bridal/gold jewellery designs dekhna chahta/chahti hoon.')" 
+                            class="w-full sm:w-auto px-8 py-4 rounded-full border border-gold-400/60 text-gold-200 hover:bg-gold-400/10 font-medium transition-all inline-flex items-center justify-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+                            Inquire on WhatsApp
+                        </button>
+                    </div>
+
+                    <!-- Mini Trust Counters -->
+                    <div class="mt-12 pt-8 border-t border-gold-400/20 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">100%</p>
+                            <p class="text-xs text-cream-200/75 mt-1">BIS 916 Hallmarked</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">HUID</p>
+                            <p class="text-xs text-cream-200/75 mt-1">Verified Purity</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">Custom</p>
+                            <p class="text-xs text-cream-200/75 mt-1">Bridal Designs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Showcase Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <div class="absolute -inset-3 rounded-3xl border border-gold-400/30 rotate-2 pointer-events-none"></div>
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-gold-400/50 bg-burgundy-900">
+                            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80" 
+                                 onerror="this.src='https://placehold.co/800x950/36080F/D4AF37?text=Anupam+Jewellers+Bridal+Gold'"
+                                 alt="Royal Indian Gold Necklace Collection" 
+                                 class="w-full h-[420px] sm:h-[460px] object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-burgundy-950 via-burgundy-950/30 to-transparent"></div>
+                            <div class="absolute bottom-0 inset-x-0 p-6">
+                                <span class="inline-block px-3 py-1 rounded-full bg-gold-400 text-burgundy-950 text-xs font-semibold mb-2">
+                                    Royal Bridal Edit
+                                </span>
+                                <h3 class="font-serif text-2xl text-white font-semibold">Handcrafted Heritage Haar</h3>
+                                <p class="text-cream-200/80 text-xs mt-1">Available in 22K (916) Yellow & Antique Gold</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Live Gold & Silver Rate Ticker / Card Section -->
+    <section id="rates" class="py-12 sm:py-16 -mt-8 relative z-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto bg-white rounded-3xl shadow-xl border border-gold-200 p-6 sm:p-8 lg:p-10">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-cream-200">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full mb-2">
+                        <span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+                        Today's Market Bullion Board
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-burgundy-900">
+                        Aaj Ka Sona & Chandi Bhav
+                    </h2>
+                    <p id="rate-timestamp" class="text-xs text-stone-500 mt-1">
+                        Updated: Today • Phaphund, Auraiya Bullion Standard (Excl. GST & Making)
+                    </p>
+                </div>
+
+                <!-- Owner Update Rates Button -->
+                <button onclick="openRateModal()" 
+                    class="self-start sm:self-center inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-gold-100 text-burgundy-900 border border-gold-300 text-xs sm:text-sm font-medium transition-colors">
+                    <i class="fa-solid fa-pen-to-square text-gold-600"></i>
+                    Update Rates (Owner)
+                </button>
+            </div>
+
+            <!-- 3 Rate Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-7">
+                <!-- 24K Gold -->
+                <div class="rounded-2xl bg-gradient-to-br from-gold-50 to-cream-100 border border-gold-300/70 p-6 relative overflow-hidden">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-700">24 Karat (999)</span>
+                        <span class="w-9 h-9 rounded-full bg-gold-400/20 text-gold-700 flex items-center justify-center">
+                            <i class="fa-solid fa-coins"></i>
+                        </span>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-stone-800 mt-2">Pure Gold (10 Grams)</h3>
+                    <p id="display-rate-24k" class="font-serif text-3xl sm:text-4xl font-bold text-burgundy-900 mt-3">
+                        ₹ 78,500
+                    </p>
+                    <p class="text-xs text-stone-500 mt-2">Fine Gold Coin & Bullion Rate</p>
+                </div>
+
+                <!-- 22K Gold -->
+                <div class="rounded-2xl bg-burgundy-900 text-cream-50 border border-gold-400/50 p-6 relative overflow-hidden shadow-md">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-300">22 Karat (916 BIS)</span>
+                        <span class="w-9 h-9 rounded-full bg-gold-400/20 text-gold-300 flex items-center justify-center">
+                            <i class="fa-solid fa-ring"></i>
+                        </span>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-white mt-2">Hallmark Jewellery (10g)</h3>
+                    <p id="display-rate-22k" class="font-serif text-3xl sm:text-4xl font-bold text-gold-400 mt-3">
+                        ₹ 72,100
+                    </p>
+                    <p class="text-xs text-cream-200/75 mt-2">Standard Ornament Gold Rate</p>
+                </div>
+
+                <!-- Silver -->
+                <div class="rounded-2xl bg-gradient-to-br from-slate-50 to-stone-100 border border-stone-200 p-6 relative overflow-hidden">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-stone-600">Pure Silver (999)</span>
+                        <span class="w-9 h-9 rounded-full bg-stone-200 text-stone-700 flex items-center justify-center">
+                            <i class="fa-solid fa-gem"></i>
+                        </span>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-stone-800 mt-2">Chandi Rate (1 Kg)</h3>
+                    <p id="display-rate-silver" class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-3">
+                        ₹ 92,000
+                    </p>
+                    <p class="text-xs text-stone-500 mt-2">Payal, Bartan & Gift Articles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Featured Jewelry Collections with Category Filter Tabs -->
+    <section id="collections" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600">Exquisite Craftsmanship</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-burgundy-900 mt-2">
+                Signature Jewellery Collections
+            </h2>
+            <p class="text-stone-600 text-sm sm:text-base mt-3">
+                Explore our handpicked designs crafted in 100% BIS Hallmarked 916 Gold & Sterling Silver. Click any design to inquire directly on WhatsApp.
+            </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="filter-tabs" class="mt-10 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+            <button data-category="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-burgundy-900 text-gold-300 shadow-sm">
+                All Collections
+            </button>
+            <button data-category="necklaces" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-stone-700 border border-gold-200 hover:border-gold-400">
+                Gold Necklaces
+            </button>
+            <button data-category="bridal" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-stone-700 border border-gold-200 hover:border-gold-400">
+                Bridal Sets
+            </button>
+            <button data-category="rings-earrings" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-stone-700 border border-gold-200 hover:border-gold-400">
+                Rings & Earrings
+            </button>
+            <button data-category="silver" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-stone-700 border border-gold-200 hover:border-gold-400">
+                Silver Articles
+            </button>
+        </div>
+
+        <!-- Jewelry Grid (Populated via JS for crisp filtering) -->
+        <div id="jewelry-grid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+            <!-- Cards injected dynamically -->
+        </div>
+    </section>
+
+    <!-- 5. Trust & Purity Highlights -->
+    <section id="trust" class="py-16 sm:py-20 bg-cream-100 border-y border-gold-200/70 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600">The Anupam Promise</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-burgundy-900 mt-2">
+                    Why Families Trust Anupam Jewellers
+                </h2>
+                <p class="text-stone-600 text-sm sm:text-base mt-3">
+                    Har khareedari mein poori pardarshita (transparency) aur shuddhata ki guarantee.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Pillar 1 -->
+                <div class="bg-white rounded-3xl p-7 border border-gold-200/80 shadow-sm text-center card-hover">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-burgundy-900 text-gold-400 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-burgundy-900 mt-5">100% BIS Hallmarked 916</h3>
+                    <p class="text-stone-600 text-sm mt-2.5 leading-relaxed">
+                        Every gold ornament comes with government-certified BIS 916 Hallmark & unique 6-digit HUID number for guaranteed purity.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="bg-white rounded-3xl p-7 border border-gold-200/80 shadow-sm text-center card-hover">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-burgundy-900 text-gold-400 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-burgundy-900 mt-5">Transparent Making Charges</h3>
+                    <p class="text-stone-600 text-sm mt-2.5 leading-relaxed">
+                        Clear net-weight billing with zero hidden deductions. Exact gold weight and stone weight clearly printed on every invoice.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-white rounded-3xl p-7 border border-gold-200/80 shadow-sm text-center card-hover">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-burgundy-900 text-gold-400 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-burgundy-900 mt-5">Easy Exchange Policy</h3>
+                    <p class="text-stone-600 text-sm mt-2.5 leading-relaxed">
+                        Upgrade your old gold jewellery effortlessly with full value exchange against current prevailing market gold rates.
+                    </p>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="bg-white rounded-3xl p-7 border border-gold-200/80 shadow-sm text-center card-hover">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-burgundy-900 text-gold-400 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-burgundy-900 mt-5">Custom Bridal Orders</h3>
+                    <p class="text-stone-600 text-sm mt-2.5 leading-relaxed">
+                        Have a dream wedding design in mind? Our master karigars craft bespoke necklaces, rings, and bridal sets on order.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact & Store Location Section -->
+    <section id="contact" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+            <!-- Left Store Info Card -->
+            <div class="lg:col-span-5 bg-burgundy-950 text-cream-50 rounded-3xl p-8 sm:p-10 flex flex-col justify-between shadow-xl border border-gold-400/30">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">Visit Our Showroom</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+                        Anupam Jewellers
+                    </h2>
+                    <p class="text-cream-200/80 text-sm mt-3 leading-relaxed">
+                        Aapke parivaar ke har shubh avsar ke liye humara showroom Phaphund, Auraiya mein aapka swagat karta hai.
+                    </p>
+
+                    <div class="mt-8 space-y-6">
+                        <!-- Address -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-burgundy-900 border border-gold-400/40 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gold-300 text-sm">Showroom Address</h4>
+                                <p class="text-cream-100/90 text-sm mt-1">
+                                    Main Market / Sarafa Bazaar Road, Phaphund,<br>
+                                    District Auraiya, Uttar Pradesh - 206247
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Timings -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-burgundy-900 border border-gold-400/40 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gold-300 text-sm">Showroom Timings</h4>
+                                <p class="text-cream-100/90 text-sm mt-1">
+                                    Monday – Sunday: 10:30 AM – 8:30 PM<br>
+                                    <span class="text-xs text-gold-400/80">(Open on Wedding Season Sundays)</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Phone / WhatsApp -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-burgundy-900 border border-gold-400/40 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div class="w-full">
+                                <div class="flex items-center justify-between">
+                                    <h4 class="font-semibold text-gold-300 text-sm">Call & WhatsApp</h4>
+                                    <button onclick="openRateModal()" class="text-[11px] text-gold-400 underline hover:text-gold-200">
+                                        Edit Number
+                                    </button>
+                                </div>
+                                <p id="display-phone-number" class="text-cream-100 font-medium text-base mt-1">
+                                    +91 98390 XXXXX
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Directions Button -->
+                <div class="mt-9 pt-6 border-t border-gold-400/20">
+                    <a href="https://maps.google.com/?q=Phaphund,Auraiya,Uttar+Pradesh" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3.5 px-5 rounded-2xl bg-gold-400/15 hover:bg-gold-400/25 border border-gold-400/50 text-gold-200 text-sm font-medium flex items-center justify-center gap-2 transition-all">
+                        <i class="fa-solid fa-diamond-turn-right text-gold-400"></i>
+                        Open Phaphund Location in Google Maps
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Inquiry Form -->
+            <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-gold-200 shadow-lg">
+                <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600">Direct Inquiry</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-burgundy-900 mt-1">
+                    Send Us a Message or Book a Visit
+                </h3>
+                <p class="text-stone-600 text-sm mt-2">
+                    Apni pasand ki jewellery, custom order ya gold rate inquiry ke liye neeche form bharein—seedha WhatsApp par message bhejein.
+                </p>
+
+                <form id="inquiry-form" class="mt-7 space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="cust-name" class="block text-xs font-semibold text-stone-700 uppercase tracking-wider mb-2">
+                                Your Full Name *
+                            </label>
+                            <input type="text" id="cust-name" required placeholder="e.g., Rahul Sharma"
+                                class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-gold-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-400/30 outline-none text-sm">
+                        </div>
+                        <div>
+                            <label for="cust-phone" class="block text-xs font-semibold text-stone-700 uppercase tracking-wider mb-2">
+                                Mobile Number *
+                            </label>
+                            <input type="tel" id="cust-phone" required placeholder="e.g., 98390XXXXX"
+                                class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-gold-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-400/30 outline-none text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="cust-interest" class="block text-xs font-semibold text-stone-700 uppercase tracking-wider mb-2">
+                            Jewellery Category
+                        </label>
+                        <select id="cust-interest" 
+                            class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-gold-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-400/30 outline-none text-sm">
+                            <option value="Bridal Gold Set">Bridal Gold Set (Shaadi Collection)</option>
+                            <option value="Gold Necklace / Haar">Gold Necklace / Haar (916 BIS)</option>
+                            <option value="Rings, Earrings & Bangles">Rings, Earrings & Bangles</option>
+                            <option value="Silver Jewellery & Gift Articles">Silver Jewellery & Gift Articles</option>
+                            <option value="Old Gold Exchange Inquiry">Old Gold Exchange Inquiry</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="cust-message" class="block text-xs font-semibold text-stone-700 uppercase tracking-wider mb-2">
+                            Your Message / Weight Requirement
+                        </label>
+                        <textarea id="cust-message" rows="3" placeholder="e.g., Mujhe 20-25 gram mein bridal necklace set ke designs dekhne hain..."
+                            class="w-full px-4 py-3 rounded-xl bg-cream-50 border border-gold-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-400/30 outline-none text-sm"></textarea>
+                    </div>
+
+                    <button type="submit" 
+                        class="w-full gold-btn text-burgundy-950 font-semibold py-4 px-6 rounded-2xl shadow-md flex items-center justify-center gap-2.5 text-sm sm:text-base">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        Send Inquiry via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer class="bg-burgundy-950 text-cream-200/80 border-t border-gold-400/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center pb-8 border-b border-gold-400/20">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-burgundy-900 border border-gold-400 flex items-center justify-center">
+                            <span class="font-serif text-gold-400 font-bold">AJ</span>
+                        </div>
+                        <span class="font-serif text-2xl font-bold text-white">Anupam Jewellers</span>
+                    </div>
+                    <p class="text-xs text-cream-200/70 mt-3 max-w-sm leading-relaxed">
+                        Phaphund, Auraiya's premier destination for 100% BIS Hallmarked 916 Gold, Bridal Masterpieces, and Pure Silver Jewellery.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="flex flex-wrap gap-x-6 gap-y-2 md:justify-center text-sm">
+                    <a href="#home" class="hover:text-gold-400 transition-colors">Home</a>
+                    <a href="#rates" class="hover:text-gold-400 transition-colors">Today's Rates</a>
+                    <a href="#collections" class="hover:text-gold-400 transition-colors">Collections</a>
+                    <a href="#trust" class="hover:text-gold-400 transition-colors">Purity Promise</a>
+                    <a href="#contact" class="hover:text-gold-400 transition-colors">Contact</a>
+                </div>
+
+                <!-- BIS Badge -->
+                <div class="md:text-right">
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-burgundy-900 border border-gold-400/30 text-gold-300 text-xs font-medium">
+                        <i class="fa-solid fa-shield-halved text-gold-400"></i>
+                        BIS 916 Hallmarked Certified Showroom
+                    </span>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-cream-200/60 gap-3">
+                <p>&copy; <span id="current-year"></span> Anupam Jewellers, Phaphund (Auraiya, U.P.). All Rights Reserved.</p>
+                <p>Crafted with Purity & Tradition.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile/Desktop WhatsApp Quick Action Button -->
+    <button onclick="openWhatsApp('Namaste Anupam Jewellers! Mujhe aaj ke gold rate aur jewellery designs ke baare mein puchna hai.')"
+        aria-label="Chat on WhatsApp"
+        class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xl flex items-center justify-center text-2xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <!-- Owner Modal: Update Today's Rates & Shop WhatsApp Number -->
+    <div id="rate-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-gold-300 relative">
+            <button onclick="closeRateModal()" aria-label="Close Modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream-100 hover:bg-cream-200 text-stone-700 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="flex items-center gap-2.5 text-gold-600 text-xs font-semibold uppercase tracking-wider">
+                <i class="fa-solid fa-sliders"></i>
+                Owner Quick Settings
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-burgundy-900 mt-1">
+                Update Today's Rates & Contact
+            </h3>
+            <p class="text-xs text-stone-500 mt-1">
+                Changes save automatically in your browser for quick showroom display.
+            </p>
+
+            <form id="rate-update-form" class="mt-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">24K Gold Rate (per 10g in ₹)</label>
+                    <input type="number" id="input-rate-24k" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-cream-50 border border-gold-300 text-sm font-medium">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">22K Gold 916 Rate (per 10g in ₹)</label>
+                    <input type="number" id="input-rate-22k" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-cream-50 border border-gold-300 text-sm font-medium">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">Silver Rate (per 1 Kg in ₹)</label>
+                    <input type="number" id="input-rate-silver" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-cream-50 border border-gold-300 text-sm font-medium">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-stone-700 mb-1">Shop WhatsApp Number (with 91, no +)</label>
+                    <input type="text" id="input-shop-whatsapp" placeholder="919839000000" required
+                        class="w-full px-4 py-2.5 rounded-xl bg-cream-50 border border-gold-300 text-sm font-medium">
+                </div>
+
+                <div class="pt-2 flex gap-3">
+                    <button type="button" onclick="closeRateModal()" class="w-1/3 py-3 rounded-xl border border-stone-300 text-stone-700 text-sm font-medium hover:bg-stone-100">
+                        Cancel
+                    </button>
+                    <button type="submit" class="w-2/3 gold-btn text-burgundy-950 font-semibold py-3 rounded-xl text-sm shadow">
+                        Save & Update Board
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification Box (Replaces alert()) -->
+    <div id="toast-box" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden bg-burgundy-900 text-gold-200 border border-gold-400/50 px-5 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2.5">
+        <i class="fa-solid fa-circle-check text-gold-400"></i>
+        <span id="toast-message">Updated successfully!</span>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Default Store State (Persisted in localStorage so owner edits stay saved)
+        const defaultStoreData = {
+            rate24k: 78500,
+            rate22k: 72100,
+            rateSilver: 92000,
+            whatsappNumber: '919839000000',
+            displayPhone: '+91 98390 00000',
+            lastUpdated: new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })
+        };
+
+        let storeData = { ...defaultStoreData };
+        try {
+            const saved = localStorage.getItem('anupamJewellersData');
+            if (saved) {
+                storeData = { ...defaultStoreData, ...JSON.parse(saved) };
+            }
+        } catch (e) {
+            console.warn('LocalStorage unavailable, using defaults.');
+        }
+
+        // Format Indian Rupee Numbering
+        function formatINR(num) {
+            return '₹ ' + Number(num).toLocaleString('en-IN');
+        }
+
+        // Render Bullion Rates & Phone Numbers
+        function renderStoreInfo() {
+            document.getElementById('display-rate-24k').textContent = formatINR(storeData.rate24k);
+            document.getElementById('display-rate-22k').textContent = formatINR(storeData.rate22k);
+            document.getElementById('display-rate-silver').textContent = formatINR(storeData.rateSilver);
+            document.getElementById('rate-timestamp').textContent = 
+                `Updated: ${storeData.lastUpdated} • Phaphund, Auraiya Bullion Standard (Excl. GST & Making)`;
+            
+            // Format display phone nicely
+            const cleanNum = storeData.whatsappNumber.replace(/\D/g, '');
+            if (cleanNum.length === 12 && cleanNum.startsWith('91')) {
+                document.getElementById('display-phone-number').textContent = `+91 ${cleanNum.slice(2, 7)} ${cleanNum.slice(7)}`;
+            } else {
+                document.getElementById('display-phone-number').textContent = `+${cleanNum}`;
+            }
+        }
+
+        // Featured Jewelry Catalog Data
+        const jewelryCatalog = [
+            {
+                id: 1,
+                name: 'Rajwada Heritage Gold Haar',
+                category: 'necklaces',
+                categoryLabel: 'Gold Necklaces',
+                purity: 'BIS Hallmarked 916 (22K)',
+                weight: 'Approx. 28.50 gm',
+                image: 'https://images.unsplash.com/photo-1601121141799-c70a18722766?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/36080F/D4AF37?text=Rajwada+Gold+Haar'
+            },
+            {
+                id: 2,
+                name: 'Maharani Dulhan Bridal Set',
+                category: 'bridal',
+                categoryLabel: 'Bridal Sets',
+                purity: 'BIS Hallmarked 916 (22K)',
+                weight: 'Approx. 52.00 gm',
+                image: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/36080F/D4AF37?text=Maharani+Bridal+Set'
+            },
+            {
+                id: 3,
+                name: 'Royal Kundan Jhumka Earrings',
+                category: 'rings-earrings',
+                categoryLabel: 'Rings & Earrings',
+                purity: 'BIS Hallmarked 916 (22K)',
+                weight: 'Approx. 11.20 gm',
+                image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/36080F/D4AF37?text=Kundan+Gold+Jhumka'
+            },
+            {
+                id: 4,
+                name: 'Pure Silver Dulhan Payal & Bichhiya',
+                category: 'silver',
+                categoryLabel: 'Silver Articles',
+                purity: '92.5 / 999 Pure Silver',
+                weight: 'Approx. 140.00 gm',
+                image: 'https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/2A2421/E5E7EB?text=Pure+Silver+Payal'
+            },
+            {
+                id: 5,
+                name: 'Shagun Antique Gold Choker',
+                category: 'necklaces',
+                categoryLabel: 'Gold Necklaces',
+                purity: 'BIS Hallmarked 916 (22K)',
+                weight: 'Approx. 22.40 gm',
+                image: 'https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/36080F/D4AF37?text=Antique+Gold+Choker'
+            },
+            {
+                id: 6,
+                name: 'Solitaire & Filigree Gold Ring',
+                category: 'rings-earrings',
+                categoryLabel: 'Rings & Earrings',
+                purity: 'BIS Hallmarked 916 (22K)',
+                weight: 'Approx. 5.80 gm',
+                image: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/36080F/D4AF37?text=Filigree+Gold+Ring'
+            },
+            {
+                id: 7,
+                name: 'Subh Vivah Complete Bridal Combo',
+                category: 'bridal',
+                categoryLabel: 'Bridal Sets',
+                purity: 'BIS Hallmarked 916 (22K)',
+                weight: 'Approx. 65.00 gm',
+                image: 'https://images.unsplash.com/photo-1617038224558-28ad3fb558a7?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/36080F/D4AF37?text=Subh+Vivah+Bridal+Set'
+            },
+            {
+                id: 8,
+                name: 'Lakshmi-Ganesh Puja Thali Set',
+                category: 'silver',
+                categoryLabel: 'Silver Articles',
+                purity: '999 Hallmarked Silver',
+                weight: 'Approx. 350.00 gm',
+                image: 'https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=700&q=80',
+                fallback: 'https://placehold.co/600x600/2A2421/E5E7EB?text=Silver+Puja+Thali'
+            }
+        ];
+
+        // Render Jewelry Cards based on active category
+        function renderJewelryGrid(filterCategory = 'all') {
+            const grid = document.getElementById('jewelry-grid');
+            const filteredItems = filterCategory === 'all' 
+                ? jewelryCatalog 
+                : jewelryCatalog.filter(item => item.category === filterCategory);
+
+            grid.innerHTML = filteredItems.map(item => `
+                <div class="bg-white rounded-3xl overflow-hidden border border-gold-200/80 shadow-sm flex flex-col justify-between card-hover group">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-cream-100">
+                            <img src="${item.image}" 
+                                 onerror="this.src='${item.fallback}'"
+                                 alt="${item.name}" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-burgundy-950/90 text-gold-300 text-[11px] font-medium backdrop-blur-sm border border-gold-400/30">
+                                ${item.purity}
+                            </span>
+                        </div>
+                        <div class="p-5">
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-gold-600">
+                                ${item.categoryLabel}
+                            </span>
+                            <h3 class="font-serif text-lg font-bold text-burgundy-900 mt-1 leading-snug">
+                                ${item.name}
+                            </h3>
+                            <div class="mt-3 flex items-center gap-2 text-xs text-stone-600 bg-cream-50 px-3 py-2 rounded-xl border border-cream-200">
+                                <i class="fa-solid fa-weight-scale text-gold-600"></i>
+                                <span>Net Weight: <strong class="text-stone-800">${item.weight}</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5">
+                        <button onclick="inquireItem('${item.name.replace(/'/g, "\\'")}', '${item.weight}')" 
+                            class="w-full py-3 px-4 rounded-xl bg-burgundy-900 hover:bg-burgundy-800 text-gold-300 text-xs sm:text-sm font-medium flex items-center justify-center gap-2 transition-colors shadow-sm">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                            Inquire on WhatsApp
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Category Filter Button Click Handling
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-burgundy-900', 'text-gold-300', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-stone-700', 'border', 'border-gold-200');
+                });
+                btn.classList.remove('bg-white', 'text-stone-700', 'border', 'border-gold-200');
+                btn.classList.add('bg-burgundy-900', 'text-gold-300', 'shadow-sm');
+
+                renderJewelryGrid(btn.dataset.category);
+            });
+        });
+
+        // Direct WhatsApp Helper
+        function openWhatsApp(messageText) {
+            const phone = storeData.whatsappNumber.replace(/\D/g, '') || '919839000000';
+            const encodedMsg = encodeURIComponent(messageText);
+            const url = `https://wa.me/${phone}?text=${encodedMsg}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        function inquireItem(itemName, weight) {
+            const msg = `Namaste Anupam Jewellers (Phaphund)! Mujhe "${itemName}" (${weight}) ka latest price aur designs details chahiye.`;
+            openWhatsApp(msg);
+        }
+
+        // Contact Form Submit -> Opens WhatsApp with formatted inquiry
+        document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const interest = document.getElementById('cust-interest').value;
+            const message = document.getElementById('cust-message').value.trim();
+
+            const fullMsg = `Namaste Anupam Jewellers!\n*Customer Name:* ${name}\n*Mobile:* ${phone}\n*Category:* ${interest}\n*Requirement:* ${message || 'Please share details & designs.'}`;
+            openWhatsApp(fullMsg);
+            showToast('Redirecting to WhatsApp with your inquiry...');
+        });
+
+        // Owner Modal Logic
+        function openRateModal() {
+            document.getElementById('input-rate-24k').value = storeData.rate24k;
+            document.getElementById('input-rate-22k').value = storeData.rate22k;
+            document.getElementById('input-rate-silver').value = storeData.rateSilver;
+            document.getElementById('input-shop-whatsapp').value = storeData.whatsappNumber;
+            document.getElementById('rate-modal').classList.remove('hidden');
+        }
+
+        function closeRateModal() {
+            document.getElementById('rate-modal').classList.add('hidden');
+        }
+
+        document.getElementById('rate-update-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            storeData.rate24k = Number(document.getElementById('input-rate-24k').value) || storeData.rate24k;
+            storeData.rate22k = Number(document.getElementById('input-rate-22k').value) || storeData.rate22k;
+            storeData.rateSilver = Number(document.getElementById('input-rate-silver').value) || storeData.rateSilver;
+            storeData.whatsappNumber = document.getElementById('input-shop-whatsapp').value.replace(/\D/g, '') || storeData.whatsappNumber;
+            storeData.lastUpdated = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+
+            try {
+                localStorage.setItem('anupamJewellersData', JSON.stringify(storeData));
+            } catch (err) {
+                console.warn('Could not persist to localStorage.');
+            }
+
+            renderStoreInfo();
+            closeRateModal();
+            showToast('Today\'s Gold/Silver rates & contact updated!');
+        });
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Toast Notification Helper
+        function showToast(msg) {
+            const toast = document.getElementById('toast-box');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3200);
+        }
+
+        // Initial Render
+        renderStoreInfo();
+        renderJewelryGrid('all');
+    </script>
+</body>
+</html>
